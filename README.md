@@ -2,7 +2,7 @@
 
 This layer holds demo applications and their integration for the Advantech
 modular BSP layers (for example
-[preprod-meta-modular-bsp-rockchip](https://dev.azure.com/AdvEECC/EECC_Internal/_git/preprod-meta-modular-bsp-rockchip)).
+[meta-modular-bsp-rockchip](https://github.com/Advantech-EECC/meta-modular-bsp-rockchip)).
 The BSP layers stay minimal and only carry board support; demos, sample
 applications and their library configuration live here instead.
 
@@ -108,7 +108,7 @@ LV_BACKEND=drm LV_DRM_CONNECTOR=<id> LV_EVDEV_DEVICE=/dev/input/eventN lvgl-demo
 on the output Weston chooses. For DRM/KMS, take the connector ids of
 `HDMI-A-1` and `LVDS-1` from `modetest -M rockchip -c`. LVDS needs the
 `lvds` overlay (see "RSB-4810 LVDS panel" in the
-[rockchip BSP README](https://dev.azure.com/AdvEECC/EECC_Internal/_git/preprod-meta-modular-bsp-rockchip?path=/README.md)). Find the
+[rockchip BSP README](https://github.com/Advantech-EECC/meta-modular-bsp-rockchip/blob/wrynose/README.md)). Find the
 touchscreen's `eventN` in `/proc/bus/input/devices`.
 
 **Kiosk use.** For a single full-screen LVGL application under Weston, use
